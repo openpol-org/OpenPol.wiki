@@ -1,4 +1,4 @@
-This is some of the work we will be focusing on this calendar year. We continuously tune the plan based on feedback and we will provide more detail in each of our [monthly iteration plans](https://github.com/Microsoft/appcenter/wiki/Iteration-Plans). Please follow along and let us know what you think!
+This is some of the work we will be focusing on this calendar year. Please follow along and let us know what you think!
 
 Legend of annotations:
 
