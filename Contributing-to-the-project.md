@@ -1,4 +1,4 @@
- ## Contributing to the Sample
+ ## Contributing
 
  - [Questions](#question)
  - [Issues or Bugs](#issue)
